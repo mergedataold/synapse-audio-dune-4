@@ -62,3 +62,4 @@ Learn the modulation matrix on day one, specifically the LFO to wavetable positi
 Synapse Audio and Dune are trademarks of Synapse Audio Software. This page is an independent write up by a user and is not affiliated with or endorsed by the vendor.
 
 <!-- m:2cd110e075 -->
+
